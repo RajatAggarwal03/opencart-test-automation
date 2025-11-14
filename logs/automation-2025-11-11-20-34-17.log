@@ -1,0 +1,65 @@
+19:23:06.058 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+19:23:09.529 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+19:26:27.458 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\grouping.xml"
+19:26:28.104 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\grouping.xml
+
+19:26:40.188 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+19:26:41.997 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+22:54:48.057 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\grouping.xml"
+22:54:48.895 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\grouping.xml
+
+22:56:11.462 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+22:57:36.854 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\grouping.xml"
+22:57:39.036 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\grouping.xml
+
+22:58:27.154 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+16:05:03.361 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\grouping.xml"
+16:05:03.921 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\grouping.xml
+
+16:05:18.259 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+16:05:18.633 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount Link....
+16:05:19.341 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link....
+16:05:19.390 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:05:21.461 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating excepted message....
+16:05:21.560 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+16:05:28.216 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+16:05:30.101 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+16:12:11.157 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\grouping.xml"
+16:12:12.107 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\grouping.xml
+
+16:12:22.347 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+16:12:22.594 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount Link....
+16:12:23.218 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link....
+16:12:23.264 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:12:24.532 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating excepted message....
+16:12:25.478 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+16:12:34.748 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+16:23:37.109 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\master.xml"
+16:23:37.556 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\master.xml
+
+16:23:47.189 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+16:23:47.491 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount Link....
+16:23:48.391 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link....
+16:23:48.399 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:23:50.124 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating excepted message....
+16:23:50.194 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+16:23:56.568 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+16:29:16.057 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\test-output\testng-failed.xml"
+16:29:16.423 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\test-output\testng-failed.xml
+
+16:29:24.524 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+16:29:26.793 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+20:33:55.347 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Rajat\OpencartV121\master.xml"
+20:33:56.068 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Rajat\OpencartV121\master.xml
+
+20:34:16.096 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+20:34:16.416 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount Link....
+20:34:17.114 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link....
